@@ -1,0 +1,31 @@
+{
+  "project": "project-03-atlassentinel",
+  "name": "AtlasSentinel",
+  "network": "studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "explorer": "https://explorer-studio.genlayer.com",
+  "contractAddress": "0x72fa0C01279A979dA4eF0e7242789B315D7A4Bd9",
+  "deployTxHash": "0x70af54821e123125c2d82d2ac6304d5f7e21b5e3f5a8a2a99212fae2649cdd29",
+  "deployTxExplorer": "https://explorer-studio.genlayer.com/tx/0x70af54821e123125c2d82d2ac6304d5f7e21b5e3f5a8a2a99212fae2649cdd29",
+  "contractExplorer": "https://explorer-studio.genlayer.com/contracts/0x72fa0C01279A979dA4eF0e7242789B315D7A4Bd9",
+  "deployer": "0x184f30aC1316250895E0C27B2915a6e77Bb876Ce",
+  "deployedAt": "2026-06-22T04:17:52.338Z",
+  "statusName": 7,
+  "smoke": {
+    "create_watch": "0x3da5d37ff3c74fcd70d847ae07a8e2efd279283565268f349eda08cca7aa4163",
+    "activate_watch": "0xf24e3333d2d63eb505b5596296dd9d6d74b61c66a8a794ecf00ae7bd6129923d",
+    "submit_risk_report": "0x8c767f4798e499100e49adb179d946aa96b4a27b33983417b564544dfe3d7c67",
+    "assess_report": "0x69c9c80356432642a14aa818fc830614a961985a5c8273fb2ec6e253f94e34ce",
+    "challenge_report": "0xb53015fcf9578d50b948e1cac38832ee11a58b53472b91a385e878c4e3d641d8",
+    "file_appeal": "0x68ba722d14b5e92b390c4a0ccaca9ac2537779414ba7e7efe75a782dc16987ad",
+    "resolve_challenge": "0x388d1aa6d6954c33332a75128a0ec32bd76181ee3ccfb72ad277c5d5c22ad9ea",
+    "resolve_appeal": "0x1fdcbe47d0c4e6ddfbd727eb0b1f1b87a8a2b1f9fc45c957052285d322ec1914",
+    "finalize_watch": "0x98b2162431c44ca97ca66eef2b27866a2f0157a3914a07c0113f0927fd915885",
+    "archive_watch": "0x373fd99342777af70197387561805923c5abc96fb7abcee929145d5069ef274b",
+    "watchId": "0",
+    "reportId": "0",
+    "publish_alert": "0x9bbe1318bc4ff22008e7ea6b0bb024b086584ac0d92ae4ef065345d7b711f794",
+    "alertWatchId": "1"
+  }
+}
